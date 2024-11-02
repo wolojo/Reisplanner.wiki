@@ -1,0 +1,31 @@
+Onderwerpen:
+- Object deconstructing
+  - rename
+  - default values 
+  - Parameters
+- Optional chaining
+- !!, ||= && operator en gevaren daarvan.
+- Array spread op een NodeList
+  - En uiteraard: wat is een NodeList
+- Array operators
+  - map
+  - filter
+  - sort
+  - reduce
+  - flatten
+  - ...
+- dynamic imports (lazy loading)
+- Object
+  - .keys
+  - .values
+  - .assign
+- []
+  - .concat
+  - .at (negative values)
+- Intl (web)
+- Array.from
+- Closures
+- Eventloop (multitasking in een singletask language)
+- Functies als variabelen
+
+
