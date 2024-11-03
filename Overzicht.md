@@ -1,4 +1,5 @@
 Onderwerpen:
+- Callbacks, Promises en async
 - Object deconstructing
   - rename
   - default values 
