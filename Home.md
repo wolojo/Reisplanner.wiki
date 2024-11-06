@@ -1,4 +1,7 @@
 Onderwerpen:
+- Arrow functions
+  - this, that
+  - .bind en .apply
 - Callbacks, Promises en async
 - Object deconstructing
   - rename
