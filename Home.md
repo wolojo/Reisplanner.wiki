@@ -30,5 +30,11 @@ Onderwerpen:
 - Closures
 - Eventloop (multitasking in een singletask language)
 - Functies als variabelen
+- OOP
+  - E6 classes
+- modules
+  - CommonJs vs ES modules
+- Map, Set, WeakMap, WeakSet
+- TypeScript intro?
 
 
