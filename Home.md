@@ -3,13 +3,13 @@ Onderwerpen:
   - this, that
   - .bind en .apply
 - Callbacks, Promises en async
-- Object deconstructing
+- Object en Array deconstructing
   - rename
   - default values 
   - Parameters
+  - Array spread op een NodeList
 - Optional chaining
 - !!, ||= && operator en gevaren daarvan.
-- Array spread op een NodeList
   - En uiteraard: wat is een NodeList
 - Array operators
   - map
@@ -17,15 +17,14 @@ Onderwerpen:
   - sort
   - reduce
   - flatten
+  - slice
+  - .concat
+  - .at (negative values)
   - ...
-- dynamic imports (lazy loading)
 - Object
   - .keys
   - .values
   - .assign
-- []
-  - .concat
-  - .at (negative values)
 - Intl (web)
 - Array.from
 - Closures
